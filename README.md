@@ -12,18 +12,23 @@ Une ligne représente les données IPS pour un lycée du Rhone
 
 ## Installer    
 Avec uv :
-`uv venv`
-`uv pip install -r .\requirements.txt`
+```python
+uv venv
+uv pip install -r .\requirements.txt
+```
 
 
 ## Lancer
-`uv run python main.py`
-La sortie est un fichier ` synthese.csv` à la racine du projet
+```python
+uv run python main.py
+```
+
+La sortie est un fichier `synthese.csv` à la racine du projet, qui contient pour chaque niveau d'établissement, l'IPS moyen, médian, minimum et maximum.
 
 ## Résultats
-|niveau|etablissements|ips_moyen|ips_min|ips_max|
-| --- | --- | --- | --- | --- |
-|collèges|173|110.8|69.1|154.1|
-|lycées|115|112.1|69.6|153.3|
+|niveau|etablissements|ips_moyen|ips_median|ips_min|ips_max|
+| --- | --- | --- | --- | --- | --- |
+|collèges|173|110.8|110.5|69.1|154.1|
+|lycées|115|112.1|114.7|69.6|153.3|
 
 Pour les établissements du Rhône, l'IPS moyen des lycées est légèrement plus elevé que celui des collèges.

@@ -12,14 +12,14 @@ Une ligne représente les données IPS pour un lycée du Rhone
 
 ## Installer    
 Avec uv :
-```python
+```powershell
 uv venv
 uv pip install -r .\requirements.txt
 ```
 
 
 ## Lancer
-```python
+```powershell
 uv run python main.py
 ```
 

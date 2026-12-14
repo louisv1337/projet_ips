@@ -32,4 +32,4 @@ La sortie est un fichier `synthese.csv` à la racine du projet, qui contient pou
 
 ## Résultats
 
-Pour les établissements du Rhône, l'IPS moyen des lycées est légèrement plus elevé que celui des collèges.
+Pour les établissements du Rhône, l'IPS moyen des lycées (**112,1**) est légèrement plus elevé que celui des collèges (**110,8**).

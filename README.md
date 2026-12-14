@@ -23,12 +23,13 @@ uv pip install -r .\requirements.txt
 uv run python main.py
 ```
 
-La sortie est un fichier `synthese.csv` à la racine du projet, qui contient pour chaque niveau d'établissement, l'IPS moyen, médian, minimum et maximum.
+La sortie est un fichier `synthese.csv` à la racine du projet, qui contient pour chaque niveau d'établissement, l'IPS moyen, médian, minimum et maximum comme ci-dessous :
+
+|    | niveau   |   etablissements |   ips_moyen |   ips_median |   ips_min |   ips_max |
+|---:|:---------|-----------------:|------------:|-------------:|----------:|----------:|
+|  0 | collèges |              173 |       110.8 |        110.5 |      69.1 |     154.1 |
+|  1 | lycées   |              115 |       112.1 |        114.7 |      69.6 |     153.3 |
 
 ## Résultats
-|niveau|etablissements|ips_moyen|ips_median|ips_min|ips_max|
-| --- | --- | --- | --- | --- | --- |
-|collèges|173|110.8|110.5|69.1|154.1|
-|lycées|115|112.1|114.7|69.6|153.3|
 
 Pour les établissements du Rhône, l'IPS moyen des lycées est légèrement plus elevé que celui des collèges.

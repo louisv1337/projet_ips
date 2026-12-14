@@ -23,4 +23,4 @@ for niveau, infos in niveaux.items():
 synthese = pd.DataFrame(lignes)
 synthese.to_csv("synthese.csv", index=False)
 print("Niveaux :", len(synthese))
-print(synthese)
+print(synthese.to_markdown())
